@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="webpage.css">
+    <link rel="icon" href="../images/HSRicon.png">
+    <title>Honkai: Star Rail</title>
+</head>
+<body>
+
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="../videos/HSRbackgroundvideo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+    </div>
+
+    <header class="box">
+        <a href="https://hsr.hoyoverse.com/en-us/">
+            <img src="../images/HSRlogo.webp" id="logo" alt="Honkai Star Rail Logo">
+        </a>
+    </header>
+
+    <nav class="nav">
+        <h1>Navigation</h1>
+        <a href="https://honkai-star-rail.fandom.com/wiki/Honkai:_Star_Rail_Wiki">HSR Wiki</a>
+        <a href="https://starrailwarpsim.com/">HSR Warp Simulator</a>
+        <a href="https://game8.co/games/Honkai-Star-Rail/archives/409604">HSR Tier List</a>
+    </nav>
+
+    <div class="container">
+        <aside class="box sidebar">
+            <h2>Additional Content</h2>
+            <section>
+                <h3>Elements</h3>
+                <table border="2px">
+                  <th>Elements</th>
+                  <th>Break Effect Name</th>
+                  <tr>
+                    <td>Physical</td>
+                    <td>Bleed</td>
+                  </tr>
+                  <tr>
+                    <td>Fire</td>
+                    <td>Burn</td>
+                  </tr>
+                  <tr>
+                    <td>Ice</td>
+                    <td>Freeze</td>
+                  </tr>
+                  <tr>
+                    <td>Lightning</td>
+                    <td>Shock</td>
+                  </tr>
+                  <tr>
+                    <td>Wind</td>
+                    <td>Wind Shear</td>
+                  </tr>
+                  <tr>
+                    <td>Quantum</td>
+                    <td>Entanglement</td>
+                  </tr>
+                  <tr>
+                    <td>Imaginary</td>
+                    <td>Imprisonment</td>
+                  </tr>
+                </table>
+            </section>
+            <section>
+              <h3>Effect on Enemy</h3>
+              <table border="2px">
+                  <th>Break Effect Name</th>
+                  <th>Effect on Enemy</th>
+                  <tr>
+                    <td>Bleed</td>
+                    <td>Deals Physical damage over time (DoT) based on the enemy’s Max HP.</td>
+                  </tr>
+                  <tr>
+                    <td>Burn</td>
+                    <td>Deals Fire DoT over several turns.</td>
+                  </tr>
+                  <tr>
+                    <td>Freeze</td>
+                    <td>Prevents the enemy from taking action for one turn and deals Ice damage when they thaw.</td>
+                  </tr>
+                  <tr>
+                    <td>Shock</td>
+                    <td>Deals Lightning DoT over several turns.</td>
+                  </tr>
+                  <tr>
+                    <td>Wind Shear</td>
+                    <td>Deals Wind DoT that can stack up to five times for increased damage.</td>
+                  </tr>
+                  <tr>
+                    <td>Entanglement</td>
+                    <td>Delays the enemy's action and deals massive Quantum damage at the start of their next turn.</td>
+                  </tr>
+                  <tr>
+                    <td>Imprisonment</td>
+                    <td>Delays the enemy's action and reduces their SPD (Speed).</td>
+                  </tr>
+                </table>
+            </section>
+        </aside>
+
+        <main class="box content">
+            <section>
+                <h2>What is Honkai: Star Rail?</h2>
+                <p>
+                    Honkai: Star Rail is a free-to-play, space-fantasy RPG developed and published by HoYoverse 
+                    (the creators of Genshin Impact and Honkai Impact 3rd).
+                </p>
+                <p>
+                    While it shares the "Honkai" name and features some reimagined versions of characters from previous games, 
+                    it is a standalone title with a distinct story and gameplay style.
+                </p>
+
+                <h3>Key Gameplay Pillars</h3>
+                <ul>
+                    <li>
+                        <strong>Turn-Based Combat:</strong> Star Rail uses a strategic, turn-based system. You manage a team 
+                        of four characters, balancing "Skill Points" and using "Ultimate" abilities.
+                    </li>
+                    <li>
+                        <strong>The Astral Express:</strong> You play as the Trailblazer, traveling across the galaxy aboard 
+                        a cosmic train to solve local crises.
+                    </li>
+                    <li>
+                        <strong>Team Building & "Paths":</strong> 
+                        <ul>
+                            <li>The Destruction (Versatile attackers)</li>
+                            <li>The Preservation (Defensive/Shields)</li>
+                            <li>The Abundance (Healers)</li>
+                            <li>The Erudition (Multi-target attackers)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Weakness Break:</strong> Use the correct element to deplete an enemy's "Toughness" bar.
+                    </li>
+                </ul>
+
+                <h3>Exploration and Graphics</h3>
+                <p>
+                    The game features semi-open world environments—large, detailed maps filled with puzzles, treasure 
+                    chests, and NPCs—rather than one continuous open world.
+                </p>
+
+                <h3>Progression System</h3>
+                <ul>
+                    <li><strong>Gacha Mechanics:</strong> New characters and "Light Cones" are obtained through a "Warp" system.</li>
+                    <li><strong>Endgame Content:</strong> Includes rogue-like modes (Simulated Universe) and combat towers (Forgotten Hall).</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>How to play?</h2>
+                <p>
+                    <ol>
+                      <li><h3>The Combat Basics</h3></li>
+                      <p>Combat is turn-based. An action bar on the left shows the order in which characters and enemies will move.</p>
+                      <ul>
+                        <li><strong>Basic ATK:</strong> Generates one Skill Point (SP). These are relatively weak but essential for managing your resources.</li>
+                        <li><strong>Skill:</strong> Costs one Skill Point. These are unique to each character (e.g., a heavy hit, a shield, or a heal).</li>
+                        <li><strong>Ultimate:</strong> A powerful move that charges up as you take actions. Crucially, Ultimates can be activated at any time—even during an enemy's turn—to jump the queue and strike immediately.</li>
+                        <li><strong>Weakness Break:</strong> Every enemy has a white bar (Toughness) above their red health bar. Use a character with the matching element to deplete it. Once broken, the enemy is stunned and takes extra damage.</li>
+                      </ul>
+                      <li><h3>Team Composition</h3></li>
+                      <p>A standard team consists of four characters. To survive most fights, you should aim for a balanced "skeleton":</p>
+                      <ul>
+                        <li><strong>Main DPS:</strong> (Path of Destruction, Hunt, or Erudition) Your primary damage dealer.</li>
+                        <li><strong>Support/Buffer:</strong> (Path of Harmony) Boosts your team's speed or damage.</li>
+                        <li><strong>Debuffer/Sub-DPS:</strong> (Path of Nihility) Weakens enemies.</li>
+                        <li><strong>Sustain:</strong> (Path of Preservation or Abundance) A shielder or healer to keep everyone alive.</li>
+                      </ul>
+                      <li><h3>Exploration and Interaction</h3></li>
+                      <p>When you aren't fighting, you are exploring "Zones."</p>
+                      <ul>
+                        <li><strong>Techniques:</strong> Before entering a fight, you can use a character’s "Technique" in the overworld to buff your team or ambush enemies for an early advantage.</li>
+                        <li><strong>Space Anchors:</strong> These are your fast-travel points. Standing near one also fully heals your entire team for free.</li>
+                        <li><strong>Puzzles:</strong> Many maps contain "Formidable Foes" guarding chests or environmental puzzles that reward you with Stellar Jade (the currency used to get new characters).</li>
+                        </ul>
+                        <li><h3>Progression Loop</h3></li>
+                        <p>To get stronger, you’ll need to manage a few different "levels":</p>
+                        <ol type="A">
+                          <li><strong>Character Level:</strong> Increased using EXP materials.</li>
+                          <li><strong>Light Cones:</strong> These are essentially your "weapons." Level them up and "superimpose" duplicates to boost their effects.</li>
+                          <li><strong>Traces:</strong> This is the skill tree. You must spend materials gathered from "Calyxes" (combat challenges) to upgrade the potency of your abilities.</li>
+                          <li><strong>Relics:</strong> Equipment sets unlocked later in the game that provide massive stat boosts.</li>
+                        </ol>
+                        <li><h3>The "Warp" (Gacha) System</h3></li>
+                        <p>This is how you get new characters. You spend Star Rail Passes on banners.</p>
+                        <ul>
+                          <li><strong>Tip:</strong> Generally, save your Stellar Jade for "Limited Event" banners rather than the standard banner, as event characters are usually much more powerful and unique.</li>
+                        </ul>
+                    </ol>
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; Manalansan</p>
+    </footer>
+
+</body>
+</html>
